@@ -39,7 +39,7 @@ class ModuleInstance extends InstanceBase {
 
 	async configUpdated(config) {
 		this.config = config
-		this.init()
+		this.init(config)
 	}
 	// Return config fields for web config
 	getConfigFields() {
